@@ -6,13 +6,13 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=RAKESH40-lgtm" alt="RAKESH40-lgtm" /></a> </p>
 
-- 🔭 I'm currently working on **React and React Native projects**
+- 🔭 I'm currently working on **Python FullStack **
 
-- 🌱 I'm currently learning **Typescript **
+- 🌱 I'm currently learning **Python **
 
 - 🤝 I'm looking for help with **System design**
 
-- 💬 Ask me about **React React Native **
+- 💬 Ask me about **Full stack **
 
 - 📫 How to reach me **rakeshvsharman@gmail.com**
 
