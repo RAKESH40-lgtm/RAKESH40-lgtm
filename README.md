@@ -129,8 +129,7 @@ April 2023 – February 2026
 ## 📫 Connect With Me
 
 - 📧 Email: [rakeshvsharman@gmail.com](mailto:rakeshvsharman@gmail.com)
-- 💼 LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
-- 🐙 GitHub: [Add your GitHub profile URL](https://github.com/)
+- 💼 LinkedIn: [Rakesh][(https://www.linkedin.com/in/sharman-rakesh)]
 
 ---
 
